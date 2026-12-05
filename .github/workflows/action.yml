@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: 💞 checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
       - name: 🌈 deploy com senha
         uses: ./
         with:
@@ -24,7 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: 💞 checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
       - name: 🌈 deploy com chave
         uses: ./
         with:
@@ -39,7 +39,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: 💞 checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
       - name: 🌈 deploy com key e senha
         uses: ./
         with:
@@ -55,7 +55,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: 💞 checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
       - name: 🌈 deploy só com pasta
         uses: ./
         with:
@@ -70,7 +70,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: 💞 checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
       - name: 🌈 executa só comandos
         uses: ./
         with:
@@ -85,7 +85,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: 💞 checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
       - name: 🌈 executa com PORT=22
         uses: ./
         with:
@@ -101,7 +101,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: 💞 checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
       - name: 🌈 executa com PORT vazia
         uses: ./
         with:
@@ -116,7 +116,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: 💞 checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
       # IP de TEST-NET (RFC 5737): nao existe. Se a guarda regredir, o ssh
       # apenas da timeout - nunca alcanca um servidor real.
       - name: 🌈 tenta limpar FOLDER=/
@@ -142,7 +142,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: 💞 checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
       - name: 🌈 espera erro
         id: expect_fail
         uses: ./
